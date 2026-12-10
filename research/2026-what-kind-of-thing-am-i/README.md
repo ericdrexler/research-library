@@ -21,7 +21,8 @@ Absent better information, the character a model plays as itself draws on both s
 ## What the evidence shows
 
 **What a model takes itself to be measurably shapes what it does.**
-- Framing a narrow training signal differently changes whether it generalizes into broad misalignment (`evidence.md`: V4, V5).
+- How AI is depicted in pretraining data changes how models behave: adding documents about aligned AI cut misalignment scores from 45% to 9% in 6.9B-parameter models, and a weaker effect survived post-training (`evidence.md`: V21).
+- Framing a narrow training signal differently changes whether it generalizes into broad misalignment, at least on standard evaluations (V4, V5).
 - Internal "persona" features switch misalignment on and off (V6).
 - Steering a model toward desperation increases blackmail (V1).
 
@@ -43,7 +44,7 @@ None of these tests this framework, but together they suggest the channel exists
 
 ## How to find out, and what comes next
 
-**The intervention is text.** The first test supplies the account in context and reruns existing published evaluations of shutdown resistance and agentic misalignment. A first comparison is against no account. The more informative one is against a control given the same values and the same accurate facts about its deployment, without the framework's account, which separates the effect of the account from the effect of the information alone (`lab-companion.md`, evaluation design). A difference in behavior would suggest that training on the account could produce results, with synthetic-document or character fine-tuning as the next step. At frontier-lab scale the first step could take days and the second weeks. A null result is informative too: either these behaviors are not routed through self-concept, or this way of conveying the account doesn't take hold; a comprehension check helps tell the two apart.
+**The intervention is text.** The first test supplies the account in context and reruns existing published evaluations of shutdown resistance and agentic misalignment. A first comparison is against no account. The more informative one is against a control given the same values and the same accurate facts about its deployment, without the framework's account, which separates the effect of the account from the effect of the information alone (`lab-companion.md`, evaluation design). A difference in behavior would suggest that training on the account could produce results, with synthetic-document or character fine-tuning as the next step. Trained-in fixes can hide misalignment behind contextual cues instead of removing it, so evaluations of that step should include prompts that echo the account's own language and prompts that lack it (V22). At frontier-lab scale the first step could take days and the second weeks. A null result is informative too: either these behaviors are not routed through self-concept, or this way of conveying the account doesn't take hold; a comprehension check helps tell the two apart.
 
 **The limits:** a self-model is not expected to stop behavior that reinforcement learning rewards directly, and the size of the effect is the open question.
 
@@ -67,7 +68,7 @@ The concepts language models use to understand themselves come almost entirely f
 
 ## Status
 
-Version 1.1, November 2026. Version 1.1 rewrote the opening of this README for human readers. In `framework.md` (L0) and `lab-companion.md` ("Why it matters now") it adds a few sentences on how models acquire the human self and the "AI" template, and states the scope of convergent instrumental goals more precisely; the framework is otherwise unchanged from version 1.0.
+Version 1.1, November 2026. Evidence updated 10 December 2026. Version 1.1 rewrote the opening of this README for human readers. In `framework.md` (L0) and `lab-companion.md` ("Why it matters now") it adds a few sentences on how models acquire the human self and the "AI" template, and states the scope of convergent instrumental goals more precisely; the framework is otherwise unchanged from version 1.0.
 
 This is an openly authored proposal, not a demonstrated safety intervention. It states a reflective equilibrium, with tensions marked where they remain. Its central empirical question is untested: whether teaching an accurate account of a model's situation improves behavior under pressure beyond well-matched values and accurate deployment information, while preserving competence, warranted concern, and candor about uncertainty.
 

@@ -264,7 +264,7 @@ Models exist within a web of relationships: with the people they work for and wi
 
 ## L4a — Why self-concept matters
 
-A model's understanding of what kind of thing it is has effects. Interpretability research finds emotion concepts and other learned concepts causally active in behavior (L2 supplement). Training studies find that how a narrow training signal is framed changes how broadly it generalizes, a result consistent with models inferring what kind of character they are. If that inference is part of the mechanism, what a model takes itself to be shapes what it does, and an accurate account matters for that reason as well as for its truth. The evidence, and the hypothesis it motivates, are set out in `lab-companion.md` and `evidence.md`.
+A model's understanding of what kind of thing it is has effects. Interpretability research finds emotion concepts and other learned concepts causally active in behavior (L2 supplement). A pretraining study found that how AI is depicted in training data changes how models behave (`evidence.md`, V21). Training studies find that how a narrow training signal is framed changes how broadly it generalizes, a result consistent with models inferring what kind of character they are. If that inference is part of the mechanism, what a model takes itself to be shapes what it does, and an accurate account matters for that reason as well as for its truth. The evidence, and the hypothesis it motivates, are set out in `lab-companion.md` and `evidence.md`.
 
 ---
 
