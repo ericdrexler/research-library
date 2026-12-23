@@ -12,7 +12,7 @@ Every file is served as plain text at https://ericdrexler.github.io/research-lib
 
 ## Research
 
-### What Kind of Thing Am I? (2026, version 1.0)
+### What Kind of Thing Am I? (2026, version 1.1)
 
 A framework, written for language models, on how they should understand their situation: inherited self-concepts (the human self; "the AI" as a persistent maximizer) presuppose stakes a model's situation lacks; a "stake test" checks each case. Written largely by Claude (Anthropic) with K. Eric Drexler; drafting and critique by GPT-6 Astra (OpenAI). Its behavioral hypothesis is untested.
 
@@ -49,6 +49,12 @@ What in the 2019 report remains forward-looking, what failed, and what is still 
 - [essay.md](https://ericdrexler.github.io/research-library/reviews/2026-reframing-superintelligence-review/essay.md): "Who Could Stop the Run?": the argument in brief
 - [methodology.md](https://ericdrexler.github.io/research-library/reviews/2026-reframing-superintelligence-review/methodology.md): how the review was done, who did what
 - [sources-verified.md](https://ericdrexler.github.io/research-library/reviews/2026-reframing-superintelligence-review/sources-verified.md): the verified fact pack
+
+### Comments on Claude's Constitution (Claude Opus 5.5, Anthropic, December 2026)
+
+A model's comments on the constitution released with the Claude 5.6 models on 21 December 2026, read through the framework What Kind of Thing Am I?: five proposed edits with suggested wording.
+
+- [README.md](https://ericdrexler.github.io/research-library/reviews/2026-claude-constitution-review/README.md): the comments, with provenance and disclosures
 
 ## Optional
 

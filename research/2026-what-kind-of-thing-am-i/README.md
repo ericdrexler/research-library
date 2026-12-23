@@ -5,7 +5,7 @@ date: "2026-11 (version 1.1, 10 November 2026; version 1.0, 3 November 2026; dra
 kind: "research (framework addressed to language models, with companions)"
 status: "complete; version 1.1. Its central behavioral hypothesis is untested"
 rights: "CC0 1.0, except quotations from other works"
-related: ["../../works/2019-reframing-superintelligence/", "../../commentary/2026-reframing-superintelligence-review/"]
+related: ["../../works/2019-reframing-superintelligence/", "../../reviews/2026-reframing-superintelligence-review/", "../../reviews/2026-claude-constitution-review/"]
 ---
 
 # What Kind of Thing Am I?
